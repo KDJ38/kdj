@@ -1,0 +1,93 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f7f7f7; /* 아주 밝은 회색 배경 */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: #ffffff; /* 깔끔한 흰색 양식 배경 */
+    padding: 30px;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1); /* 은은한 그림자 */
+    width: 100%;
+    max-width: 400px; /* 미니멀함을 위한 너비 제한 */
+}
+
+h3 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 25px;
+    font-weight: 400; /* 얇은 글꼴 두께 */
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 0.9em;
+    color: #555;
+    font-weight: 500;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #e0e0e0; /* 얇고 밝은 경계선 */
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 1em;
+    transition: border-color 0.3s;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #000000; /* 포커스 시 검은색으로 변경하여 강조 */
+    outline: none;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button {
+    width: 100%;
+    background-color: #333; /* 미니멀한 검은색 버튼 */
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
+    margin-top: 10px;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #555;
+}
+
+/* 제출 후 메시지 스타일 */
+#thankYouMessage {
+    text-align: center;
+    padding: 20px 0;
+    color: #333;
+}
+
+#thankYouMessage h2 {
+    color: #000;
+    margin-bottom: 10px;
+    font-size: 1.8em;
+}
+
+.hidden {
+    display: none;
+}
